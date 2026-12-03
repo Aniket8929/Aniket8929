@@ -1,6 +1,6 @@
 # 💫 About Me
 
-I’m a **Frontend Developer & Data Analyst** passionate about building modern, responsive web applications and turning raw data into meaningful, actionable insights. I enjoy working at the intersection of **technology, design, and data** to create solutions that are both user-friendly and impactful.
+I’m a **MERN Developer & Data Analyst** passionate about building modern, responsive web applications and turning raw data into meaningful, actionable insights. I enjoy working at the intersection of **technology, design, and data** to create solutions that are both user-friendly and impactful.
 
 💻 **Frontend Development:** React, JavaScript, HTML, CSS, Tailwind CSS, Responsive Design
 📊 **Data Analytics:** SQL, Python, Pandas, NumPy, Excel, Power BI, Data Visualization
